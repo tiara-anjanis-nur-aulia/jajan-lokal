@@ -1,0 +1,110 @@
+[
+  {
+    "id": "sosis-solo-goreng",
+    "nama": "Sosis Solo Goreng",
+    "kategori": "sosis-solo",
+    "kategoriLabel": "Sosis Solo",
+    "harga": 2500,
+    "hargaDisplay": "Rp 2.500 / pcs",
+    "gambar": "assets/menu-1.jpg",
+    "deskripsi": "Sosis Solo klasik dengan baluran telur yang digoreng hingga berwarna kuning keemasan. Menghasilkan tekstur luar yang renyah dan gurih, dengan isian daging ayam cincang yang tetap lembut dan berlimpah di dalam.",
+    "isUnggulan": true,
+    "badge": "Terlaris"
+  },
+  {
+    "id": "sosis-solo-basah",
+    "nama": "Sosis Solo Basah (Kukus)",
+    "kategori": "sosis-solo",
+    "kategoriLabel": "Sosis Solo",
+    "harga": 2500,
+    "hargaDisplay": "Rp 2.500 / pcs",
+    "gambar": "assets/menu-2.jpg",
+    "deskripsi": "Kudapan khas Surakarta bertekstur lembut dengan isian daging ayam cincang yang diolah menggunakan rempah-rempah pilihan. Dibalut kulit dadar telur yang gurih, disajikan segar dan pas dinikmati bersama cabai rawit hijau.",
+    "isUnggulan": true,
+    "badge": "Khas Surakarta"
+  },
+  {
+    "id": "risol-mayo-premium",
+    "nama": "Risol Mayo Premium",
+    "kategori": "risol",
+    "kategoriLabel": "Aneka Risol",
+    "harga": 3000,
+    "hargaDisplay": "Rp 3.000 / pcs",
+    "gambar": "assets/menu-3.jpg",
+    "deskripsi": "Risol renyah dengan lapisan tepung panir garing, berisi kombinasi smoked beef gurih, potongan telur, dan racikan saus mayones yang creamy dan lumer di setiap gigitan.",
+    "isUnggulan": true,
+    "badge": "Favorit"
+  },
+  {
+    "id": "kue-lumpur-tradisional",
+    "nama": "Kue Lumpur Tradisional",
+    "kategori": "kue-basah",
+    "kategoriLabel": "Kue Tradisional",
+    "harga": 3000,
+    "hargaDisplay": "Rp 3.000 / pcs",
+    "gambar": "assets/kue-lumpur.jpg",
+    "deskripsi": "Kue tradisional bertekstur sangat lembut, padat, dan creamy berbahan dasar kentang dan santan murni. Memiliki aroma harum khas pandan dengan topping kismis manis yang memperkaya rasa.",
+    "isUnggulan": false,
+    "badge": "Manis Lembut"
+  },
+  {
+    "id": "klenyem-misro-lumer",
+    "nama": "Klenyem / Misro Lumer",
+    "kategori": "kue-basah",
+    "kategoriLabel": "Kue Tradisional",
+    "harga": 2500,
+    "hargaDisplay": "Rp 2.500 / pcs",
+    "gambar": "assets/klenyem.jpg",
+    "deskripsi": "Olahan singkong parut gurih yang digoreng hingga renyah di luar, berisian gula jawa asli yang meleleh manis di dalam. Sajian jajanan pasar tradisional yang hangat dan memanjakan lidah.",
+    "isUnggulan": false,
+    "badge": "Gula Aren Asli"
+  },
+  {
+    "id": "snackbox-acara-hemat",
+    "nama": "Paket Snack Box Acara - Hemat",
+    "kategori": "snack-box",
+    "kategoriLabel": "Paket Snack Box",
+    "harga": 9000,
+    "hargaDisplay": "Rp 9.000 / box (Min. 20 box)",
+    "gambar": "assets/snackbox.jpg",
+    "deskripsi": "Solusi praktis acara arisan dan rapat. Terdiri dari 1 Sosis Solo Basah/Goreng, 1 Risol Mayo, 1 Kue Tradisional, air mineral gelas, tisu, dan dus kemasan ramah lingkungan.",
+    "isUnggulan": true,
+    "badge": "Paket Acara"
+  },
+  {
+    "id": "snackbox-acara-premium",
+    "nama": "Paket Snack Box Acara - Lengkap",
+    "kategori": "snack-box",
+    "kategoriLabel": "Paket Snack Box",
+    "harga": 12000,
+    "hargaDisplay": "Rp 12.000 / box (Min. 20 box)",
+    "gambar": "assets/snackbox.jpg",
+    "deskripsi": "Paket premium untuk syukuran dan seminar. Terdiri dari 1 Sosis Solo, 1 Risol Mayo Premium, 1 Kue Lumpur, 1 Klenyem/Kue Asin Tambahan, air mineral, permen, dan box eksklusif.",
+    "isUnggulan": false,
+    "badge": "Terlengkap"
+  },
+  {
+    "id": "frozen-sosis-solo",
+    "nama": "Sosis Solo Frozen (Pack isi 10)",
+    "kategori": "frozen",
+    "kategoriLabel": "Frozen Food",
+    "harga": 24000,
+    "hargaDisplay": "Rp 24.000 / pack",
+    "gambar": "assets/frozen.jpg",
+    "deskripsi": "Sosis Solo siap goreng kemasan vacuum higienis tanpa bahan pengawet. Tahan hingga 1 bulan di freezer, praktis untuk stok cemilan keluarga atau oleh-oleh luar kota.",
+    "isUnggulan": true,
+    "badge": "Stok Praktis"
+  },
+  {
+    "id": "frozen-risol-mayo",
+    "nama": "Risol Mayo Frozen (Pack isi 10)",
+    "kategori": "frozen",
+    "kategoriLabel": "Frozen Food",
+    "harga": 28000,
+    "hargaDisplay": "Rp 28.000 / pack",
+    "gambar": "assets/frozen.jpg",
+    "deskripsi": "Risol mayo balut tepung panir siap goreng. Mayones lumer dan smoked beef gurih, tinggal goreng api sedang 3-5 menit hingga kuning keemasan.",
+    "isUnggulan": false,
+    "badge": "Lumer di Rumah"
+  }
+]
