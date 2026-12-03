@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontak Kami – Jajan Lokal</title>
+  <meta name="description" content="Hubungi Jajan Lokal untuk konsultasi pesanan snack box, katering kudapan tradisional, dan order frozen food di Surakarta.">
+  <link rel="icon" type="image/png" href="assets/logo.png">
+
+  <!-- Google Fonts: Roboto & Roboto Slab -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@400;600;700;800&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              orange: '#FF8C3A',
+              orangeHover: '#F07A25',
+              softBg: '#F0F8FA',
+              dark: '#18181B',
+              darkFooter: '#121212',
+              grayText: '#52525B',
+              lightGray: '#F4F4F5'
+            }
+          },
+          fontFamily: {
+            sans: ['Roboto', 'sans-serif'],
+            serif: ['"Roboto Slab"', 'serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body { font-family: 'Roboto', sans-serif; color: #27272A; }
+    h1, h2, h3, h4, h5, h6 { font-family: 'Roboto Slab', serif; }
+  </style>
+</head>
+<body class="bg-white antialiased text-gray-800 selection:bg-brand-orange selection:text-white flex flex-col min-h-screen">
+
+  <!-- TOP HEADER / NAVBAR -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-gray-100 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <a href="index.html" class="flex items-center gap-3 group">
+          <img src="assets/logo.png" alt="Logo Jajan Lokal" class="h-12 w-auto object-contain transition-transform duration-300 group-hover:scale-105">
+        </a>
+
+        <nav class="hidden md:flex items-center gap-8 text-base font-medium text-gray-700">
+          <a href="index.html" class="hover:text-brand-orange transition-colors">Beranda</a>
+          <a href="tentang-kami.html" class="hover:text-brand-orange transition-colors">Tentang Kami</a>
+          <a href="menu-produk.html" class="hover:text-brand-orange transition-colors">Menu Produk</a>
+          <a href="artikel.html" class="hover:text-brand-orange transition-colors">Artikel</a>
+          <a href="kontak-kami.html" class="text-brand-orange font-semibold">Kontak Kami</a>
+        </nav>
+
+        <!-- Header Actions: Cart & Mobile Toggle -->
+        <div class="flex items-center gap-3">
+          <!-- Cart Button -->
+          <button type="button" class="open-cart-btn relative inline-flex items-center gap-2 px-4 py-2.5 rounded-full bg-orange-50 hover:bg-orange-100 text-brand-orange font-bold text-sm border border-orange-200 transition-all shadow-sm">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/>
+            </svg>
+            <span class="hidden sm:inline">Keranjang</span>
+            <span class="cart-badge hidden ml-0.5 px-2 py-0.5 text-xs rounded-full bg-brand-orange text-white font-extrabold shadow">0</span>
+          </button>
+
+          <button id="mobileMenuBtn" type="button" aria-label="Buka Menu" class="md:hidden p-2.5 rounded-lg text-gray-700 hover:text-brand-orange hover:bg-gray-100 transition-colors">
+            <svg id="menuIcon" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+            <svg id="closeIcon" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div id="mobileMenu" class="hidden md:hidden bg-white border-b border-gray-200 px-4 pt-3 pb-6 space-y-3 shadow-xl">
+      <a href="index.html" class="block px-3 py-2 rounded-lg font-medium text-gray-700 hover:bg-gray-50">Beranda</a>
+      <a href="tentang-kami.html" class="block px-3 py-2 rounded-lg font-medium text-gray-700 hover:bg-gray-50">Tentang Kami</a>
+      <a href="menu-produk.html" class="block px-3 py-2 rounded-lg font-medium text-gray-700 hover:bg-gray-50">Menu Produk</a>
+      <a href="artikel.html" class="block px-3 py-2 rounded-lg font-medium text-gray-700 hover:bg-gray-50">Artikel</a>
+      <a href="kontak-kami.html" class="block px-3 py-2 rounded-lg font-medium text-brand-orange bg-orange-50">Kontak Kami</a>
+      <div class="pt-2">
+        <a href="https://wa.me/6287805459144" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 py-3 rounded-xl bg-brand-orange text-white font-medium shadow-md">
+          <span>Pesan via WhatsApp</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- BANNER -->
+  <section class="bg-gradient-to-r from-stone-900 to-zinc-800 text-white py-14 lg:py-20 relative overflow-hidden">
+    <div class="absolute inset-0 opacity-20 bg-cover bg-center" style="background-image: url('assets/hero-bg.jpg');"></div>
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <div class="inline-block text-xs uppercase font-semibold text-brand-orange tracking-widest mb-3">Layanan & Bantuan</div>
+      <h1 class="text-3xl sm:text-4xl lg:text-5xl font-bold mb-4">Hubungi Jajan Lokal</h1>
+      <p class="text-gray-300 max-w-2xl mx-auto text-base sm:text-lg">
+        Siap melayani kebutuhan kudapan tradisional, paket snack box acara, dan order frozen food di Surakarta dan sekitarnya.
+      </p>
+    </div>
+  </section>
+
+  <!-- CONTACT & FORM SECTION -->
+  <main class="flex-1 py-14 lg:py-20 bg-brand-lightGray/40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+        
+        <!-- Left Column: Form Pemesanan & Pertanyaan -->
+        <div class="lg:col-span-7 bg-white p-8 sm:p-10 rounded-2xl border border-gray-200 shadow-sm">
+          <div class="inline-block text-xs uppercase font-semibold text-brand-orange tracking-widest mb-2">Formulir Pesanan & Pertanyaan</div>
+          <h2 class="text-2xl sm:text-3xl font-bold text-gray-900 mb-6">
+            Kirim Rincian Kebutuhan Anda
+          </h2>
+          <p class="text-gray-600 text-sm mb-8 leading-relaxed">
+            Isi formulir di bawah ini untuk mengirim pesan pesanan langsung ke admin WhatsApp Jajan Lokal secara instan dan rapi.
+          </p>
+
+          <form id="contactForm" class="space-y-5">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <div>
+                <label for="nama" class="block text-xs font-bold text-gray-700 uppercase tracking-wider mb-2">Nama Lengkap *</label>
+                <input type="text" id="nama" required placeholder="Contoh: Ibu Rahmawati" class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:outline-none focus:ring-2 focus:ring-brand-orange focus:border-brand-orange text-sm">
+              </div>
+              <div>
+                <label for="phone" class="block text-xs font-bold text-gray-700 uppercase tracking-wider mb-2">No. WhatsApp / HP *</label>
+                <input type="tel" id="phone" required placeholder="Contoh: 081234567890" class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:outline-none focus:ring-2 focus:ring-brand-orange focus:border-brand-orange text-sm">
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <div>
+                <label for="kategori" class="block text-xs font-bold text-gray-700 uppercase tracking-wider mb-2">Kategori Pesanan *</label>
+                <select id="kategori" class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:outline-none focus:ring-2 focus:ring-brand-orange focus:border-brand-orange text-sm bg-white">
+                  <option value="Snack Box Acara">Paket Snack Box Acara</option>
+                  <option value="Sosis Solo / Risol Siap Makan">Kudapan Siap Makan (Sosis Solo / Risol)</option>
+                  <option value="Frozen Food">Stok Frozen Food</option>
+                  <option value="Pertanyaan Umum / Kerjasama">Pertanyaan Umum / Kerjasama</option>
+                </select>
+              </div>
+              <div>
+                <label for="tanggal" class="block text-xs font-bold text-gray-700 uppercase tracking-wider mb-2">Tanggal Acara / Pengiriman</label>
+                <input type="date" id="tanggal" class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:outline-none focus:ring-2 focus:ring-brand-orange focus:border-brand-orange text-sm">
+              </div>
+            </div>
+
+            <div>
+              <label for="pesan" class="block text-xs font-bold text-gray-700 uppercase tracking-wider mb-2">Rincian Pesanan & Alamat Pengiriman *</label>
+              <textarea id="pesan" rows="4" required placeholder="Tuliskan jumlah porsi/box, pilihan menu, dan alamat pengiriman di Surakarta..." class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:outline-none focus:ring-2 focus:ring-brand-orange focus:border-brand-orange text-sm"></textarea>
+            </div>
+
+            <button type="submit" class="w-full inline-flex items-center justify-center gap-2 py-4 px-6 rounded-xl bg-brand-orange text-white font-bold hover:bg-brand-orangeHover shadow-md transition-all text-base">
+              <span>Kirim Pesan via WhatsApp</span>
+              <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86.173.086.275.071.376-.044.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.043.073.043.42-.101.825zM12 2C6.477 2 2 6.477 2 12c0 1.891.524 3.66 1.434 5.176L2 22l4.981-1.395A9.957 9.957 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2z"/></svg>
+            </button>
+          </form>
+        </div>
+
+        <!-- Right Column: Detail Kontak & Peta Surakarta -->
+        <div class="lg:col-span-5 space-y-6">
+          <div class="bg-white p-8 rounded-2xl border border-gray-200 shadow-sm space-y-6">
+            <h3 class="text-xl font-bold text-gray-900 pb-3 border-b border-gray-100">
+              Informasi Kontak Resmi
+            </h3>
+
+            <div class="space-y-4 text-sm">
+              <div class="flex items-start gap-4">
+                <div class="w-10 h-10 rounded-xl bg-green-50 text-green-600 flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86.173.086.275.071.376-.044.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.043.073.043.42-.101.825zM12 2C6.477 2 2 6.477 2 12c0 1.891.524 3.66 1.434 5.176L2 22l4.981-1.395A9.957 9.957 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2z"/></svg>
+                </div>
+                <div>
+                  <div class="text-xs text-gray-500 font-semibold uppercase">WhatsApp Pemesanan</div>
+                  <a href="https://wa.me/6287805459144" target="_blank" rel="noopener noreferrer" class="text-base font-bold text-gray-900 hover:text-brand-orange">
+                    +62 878 0545 9144
+                  </a>
+                  <div class="text-xs text-emerald-600 font-medium">Fast Response</div>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-4">
+                <div class="w-10 h-10 rounded-xl bg-orange-50 text-brand-orange flex items-center justify-center shrink-0">
+                  ✉
+                </div>
+                <div>
+                  <div class="text-xs text-gray-500 font-semibold uppercase">Email Korespondensi</div>
+                  <a href="mailto:yaya.hanguksaram@gmail.com" class="text-base font-bold text-gray-900 hover:text-brand-orange">
+                    yaya.hanguksaram@gmail.com
+                  </a>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-4">
+                <div class="w-10 h-10 rounded-xl bg-sky-50 text-sky-600 flex items-center justify-center shrink-0">
+                  📍
+                </div>
+                <div>
+                  <div class="text-xs text-gray-500 font-semibold uppercase">Wilayah Layanan</div>
+                  <div class="text-base font-bold text-gray-900">Surakarta (Solo), Jawa Tengah</div>
+                  <div class="text-xs text-gray-500">Menerima pengiriman instan & luar kota</div>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-4">
+                <div class="w-10 h-10 rounded-xl bg-purple-50 text-purple-600 flex items-center justify-center shrink-0">
+                  ⏰
+                </div>
+                <div>
+                  <div class="text-xs text-gray-500 font-semibold uppercase">Jam Operasional Dapur</div>
+                  <div class="text-base font-bold text-gray-900">10.00 – 17.00 WIB</div>
+                  <div class="text-xs text-gray-500">Setiap hari (Pemesanan H-1 untuk acara besar)</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Embedded Map of Surakarta -->
+          <div class="bg-white p-4 rounded-2xl border border-gray-200 shadow-sm overflow-hidden">
+            <div class="text-xs font-bold text-gray-500 uppercase mb-3">Peta Lokasi Surakarta</div>
+            <div class="rounded-xl overflow-hidden aspect-[16/10] border border-gray-100">
+              <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d63283.42173167195!2d110.78385458994326!3d-7.558364175373801!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e7a16627ad11ab1%3A0xe7fe4e0454bc7e95!2sSurakarta%2C%20Surakarta%20City%2C%20Central%20Java!5e0!3m2!1sen!2sid!4v1716790000000!5m2!1sen!2sid"
+                width="100%" 
+                height="100%" 
+                style="border:0;" 
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade">
+              </iframe>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-brand-darkFooter text-gray-300 pt-16 pb-12 border-t border-gray-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-gray-800">
+        <div class="lg:col-span-5 space-y-4">
+          <div class="inline-flex items-center justify-center p-2 rounded-2xl bg-white shadow-md">
+            <img src="assets/logo.png" alt="Logo Jajan Lokal" class="h-10 w-auto object-contain">
+          </div>
+          <p class="text-sm text-gray-400 leading-relaxed max-w-sm">
+            Jajan Lokal menghadirkan aneka jajanan pasar dan kudapan tradisional khas Nusantara berkualitas premium tanpa bahan pengawet.
+          </p>
+        </div>
+        <div class="lg:col-span-3 space-y-3">
+          <div class="text-white font-bold text-base tracking-wide">Layanan Kami</div>
+          <ul class="space-y-2 text-sm text-gray-400">
+            <li><a href="menu-produk.html" class="hover:text-brand-orange transition-colors">Sosis Solo Homemade</a></li>
+            <li><a href="menu-produk.html" class="hover:text-brand-orange transition-colors">Aneka Risol Mayo</a></li>
+            <li><a href="menu-produk.html" class="hover:text-brand-orange transition-colors">Paket Snack Box Acara</a></li>
+            <li><a href="menu-produk.html" class="hover:text-brand-orange transition-colors">Pesanan Frozen Food</a></li>
+          </ul>
+        </div>
+        <div class="lg:col-span-4 space-y-3">
+          <div class="text-white font-bold text-base tracking-wide">Kontak & Bantuan</div>
+          <ul class="space-y-2.5 text-sm text-gray-400">
+            <li>WhatsApp: <a href="https://wa.me/6287805459144" class="text-white hover:text-brand-orange">+62 878 0545 9144</a></li>
+            <li>Email: <a href="mailto:yaya.hanguksaram@gmail.com" class="text-white hover:text-brand-orange">yaya.hanguksaram@gmail.com</a></li>
+            <li>Lokasi: Surakarta, Jawa Tengah</li>
+          </ul>
+        </div>
+      </div>
+      <div class="pt-8 text-center text-xs text-gray-500">
+        Copyright &copy; 2026 Jajan Lokal. All Rights Reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Form to WhatsApp submit
+    document.getElementById('contactForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const nama = document.getElementById('nama').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const kategori = document.getElementById('kategori').value;
+      const tanggal = document.getElementById('tanggal').value;
+      const pesan = document.getElementById('pesan').value.trim();
+
+      const text = `Halo Jajan Lokal, saya ingin memesan/berkonsultasi:%0A%0A` +
+        `*Nama:* ${encodeURIComponent(nama)}%0A` +
+        `*No. Kontak:* ${encodeURIComponent(phone)}%0A` +
+        `*Kategori:* ${encodeURIComponent(kategori)}%0A` +
+        (tanggal ? `*Tanggal Acara:* ${encodeURIComponent(tanggal)}%0A` : '') +
+        `*Rincian Pesanan:*%0A${encodeURIComponent(pesan)}`;
+
+      window.open(`https://wa.me/6287805459144?text=${text}`, '_blank');
+    });
+
+    // Mobile menu toggle
+    const btn = document.getElementById('mobileMenuBtn');
+    const menu = document.getElementById('mobileMenu');
+    const menuIcon = document.getElementById('menuIcon');
+    const closeIcon = document.getElementById('closeIcon');
+
+    btn.addEventListener('click', () => {
+      const isHidden = menu.classList.contains('hidden');
+      if (isHidden) {
+        menu.classList.remove('hidden');
+        menuIcon.classList.add('hidden');
+        closeIcon.classList.remove('hidden');
+      } else {
+        menu.classList.add('hidden');
+        menuIcon.classList.remove('hidden');
+        closeIcon.classList.add('hidden');
+      }
+    });
+  </script>
+
+  <!-- FLOATING CART BUTTON -->
+  <button type="button" class="open-cart-btn fixed bottom-6 right-6 z-50 flex items-center gap-2.5 px-5 py-3.5 rounded-full bg-brand-orange hover:bg-brand-orangeHover text-white font-bold shadow-2xl shadow-orange-500/40 hover:scale-105 active:scale-95 transition-all duration-300" title="Buka Keranjang Belanja">
+    <div class="relative">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>
+      <span class="cart-badge hidden absolute -top-2 -right-2 px-1.5 py-0.5 text-[10px] rounded-full bg-stone-900 text-white font-extrabold border border-white">0</span>
+    </div>
+    <span class="text-sm font-bold">Keranjang</span>
+  </button>
+
+  <!-- Cart Logic -->
+  <script src="js/cart.js"></script>
+</body>
+</html>
